@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Statisztika</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>🌤️ Időjárás Alkalmazás</h1>
+        <nav>
+            <a href="index.html">Főoldal</a>
+            <a href="varosok.html">Városok</a>
+            <a href="statisztika.html">Statisztika</a>
+        </nav>
+    </header>
+    
+    <main>
+        <h2>Statisztikák</h2>
+        
+        <div class="box">
+            <button onclick="mutatStatisztikakat()">Statisztikák mutatása</button>
+            <div id="statisztika"></div>
+        </div>
+        
+        <div class="box">
+            <h3>Hőmérséklet kalkulátor</h3>
+            <input type="number" id="homerseklet" placeholder="Hőmérséklet">
+            <button onclick="melegE()">Meleg vagy hideg?</button>
+            <p id="melegEredmeny"></p>
+        </div>
+    </main>
+    
+    <script src="script.js"></script>
+</body>
+</html>

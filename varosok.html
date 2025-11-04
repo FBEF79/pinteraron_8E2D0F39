@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Városok</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>🌤️ Időjárás Alkalmazás</h1>
+        <nav>
+            <a href="index.html">Főoldal</a>
+            <a href="varosok.html">Városok</a>
+            <a href="statisztika.html">Statisztika</a>
+        </nav>
+    </header>
+    
+    <main>
+        <h2>Városok listája</h2>
+        
+        <div class="box">
+            <h3>Város hozzáadása</h3>
+            <input type="text" id="ujVaros" placeholder="Város neve">
+            <button onclick="hozzaad()">Hozzáad</button>
+        </div>
+        
+        <div class="box">
+            <h3>Városok</h3>
+            <div id="varosLista"></div>
+        </div>
+        
+        <div class="box">
+            <h3>Keresés</h3>
+            <input type="text" id="kereso" placeholder="Keresés...">
+            <button onclick="keres()">Keres</button>
+            <p id="talalat"></p>
+        </div>
+    </main>
+    
+    <script src="script.js"></script>
+</body>
+</html>

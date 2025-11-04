@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Időjárás - Főoldal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>🌤️ Időjárás Alkalmazás</h1>
+        <nav>
+            <a href="index.html">Főoldal</a>
+            <a href="varosok.html">Városok</a>
+            <a href="statisztika.html">Statisztika</a>
+        </nav>
+    </header>
+    
+    <main>
+        <h2>Üdvözöljük!</h2>
+        <p>Ez egy egyszerű időjárás alkalmazás.</p>
+        
+        <div class="box">
+            <h3>Hőmérséklet átváltó</h3>
+            <input type="number" id="celsius" placeholder="Celsius">
+            <button onclick="atvaltas()">Átváltás</button>
+            <p id="eredmeny"></p>
+        </div>
+    </main>
+    
+    <script src="script.js"></script>
+</body>
+</html>
